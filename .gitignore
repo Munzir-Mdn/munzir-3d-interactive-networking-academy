@@ -1,0 +1,5 @@
+node_modules/
+package-lock.json
+academy-*.png
+test-results/
+.DS_Store
